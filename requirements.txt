@@ -1,0 +1,6 @@
+streamlit
+numpy
+scikit-learn
+scikit-image
+xgboost
+opencv-python-headless
